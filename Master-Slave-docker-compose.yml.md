@@ -1,4 +1,4 @@
-version: '3.8'
+`version: '3.8'
 services:
   socat:
     image: alpine/socat
@@ -17,4 +17,4 @@ services:
     restart: unless-stopped
   
 volumes:
-  jenkins_home:
+  jenkins_home:`
