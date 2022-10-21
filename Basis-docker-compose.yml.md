@@ -1,4 +1,4 @@
-version: '3.8'
+```version: '3.8'
 services:
   jenkins:
     image: jenkins/jenkins:lts
@@ -12,3 +12,4 @@ services:
   
 volumes:
   jenkins_home:
+```
