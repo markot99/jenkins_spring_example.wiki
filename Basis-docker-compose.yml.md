@@ -8,6 +8,8 @@ services:
       - TZ=Europe/Berlin
     volumes:
       - jenkins_home:/var/jenkins_home
+    ports:
+      - 8080:8080
     restart: unless-stopped
   
 volumes:
