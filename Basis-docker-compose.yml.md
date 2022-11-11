@@ -3,7 +3,7 @@ services:
   jenkins:
     image: jenkins/jenkins:lts
     user: root
-    container_name: jenkinsbuild
+    container_name: jenkins
     environment:
       - TZ=Europe/Berlin
     volumes:
